@@ -64,9 +64,9 @@ There is currently no support for **multi-goal** or **action-goal** rules.
 
 ### Conditions
 A condition `C` is a statement that can be True or False. Conditions can be specified with comparison operators, of which the following are supported:
-* `X > Y ` - greater than
+* `X >  Y` - greater than
 * `X >= Y` - greater than or equal
-* `X < Y ` - less than
+* `X <  Y` - less than
 * `X <= Y` - less than or equal
 * `X == Y` - equal (exact equivalence)
 * `X != Y` - not equal

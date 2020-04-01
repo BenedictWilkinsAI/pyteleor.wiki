@@ -4,7 +4,7 @@
 
 ## Mind
 
-The agent mind is written in Python, it is responsible for updating the knowledge-base based on incoming perceptions. For more details about agents and minds see [pystarworlds](https://github.com/dicelab-rhul/pystarworlds/wiki/Agent). Minds in pyteleor are special instances of minds in pystarworlds. They define the method `revise(self, **perceptions)` which should be used to update the agents beliefs based on any incoming sensory perceptions. `perceptions` is a dictionary that maps sensor ID's to the most recent perceptions.
+The agent mind is written in Python, it is responsible for updating the knowledge-base from on incoming perceptions. For more details about agents and minds see [pystarworlds](https://github.com/dicelab-rhul/pystarworlds/wiki/Agent). Minds in pyteleor are special instances of minds in pystarworlds. They define the method `revise(self, **perceptions)` which should be used to update the agents beliefs based on any incoming sensory perceptions. `perceptions` is a dictionary that maps sensor ID's to the most recent perceptions.
 
 
 
